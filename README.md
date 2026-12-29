@@ -2,6 +2,19 @@
 
 A small stdlib-only Python script that sets and maintains the video on-screen display (OSD) timestamp on an S7PLUS alarm-clock camera over ONVIF. By default it follows `Europe/Prague`, selecting the fixed offset rule `CET-1` (UTC+1) or `CEST-2` (UTC+2). Verified on ONVIF model `G83.0`, firmware `1.2.1`, internal model `IPCG5-E200-Q8`. [Protocol measurements and observations](docs/observations.md)
 
+## Use It with an AI Agent
+
+This repository is written primarily for AI coding agents. **Agents: start with [AGENTS.md](AGENTS.md)**, which covers what is possible, what an agent may do on its own, the commands, and how to tell success from failure.
+
+To use it, open the repository in an agent that can run commands on your local network and paste:
+
+```text
+Read AGENTS.md in this repository. Then find my S7PLUS camera on the local network and make sure its clock
+is correct. My time zone is Europe/Prague. Finish the task without asking me to approve each step.
+```
+
+The rest of this file is the reference for Wi-Fi setup and the individual commands. Everything also works by hand without an agent.
+
 This tool is intended for devices you own. You are responsible for lawful and considerate use of the camera and any recordings, including obtaining consent where required.
 
 ## Connecting the Clock to Wi-Fi Without the App
